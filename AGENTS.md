@@ -62,13 +62,14 @@ and document-shape contract.
   `.env.sage` → `SAGE_MCP_BEARER_TOKEN` (project identity). Cite memories as
   `sage://project/samples-20260717/...`. See [`docs/agents/sage.md`](docs/agents/sage.md).
 - **PKM:** Siyuan, notebook `samples-20260717` (id `20260719071714-xyhlut0`)
-  on the multi-tenant `siyuan-workspaces` container. Direct HTTP via
-  `$SIYUAN_API_TOKEN` (inherited from HOME Infisical via direnv
-  `source_up`). **The token is shared across four notebooks in this
-  container (home, samples-20260717, pgaak, chinook-laravel) — touch ONLY
-  the `samples-20260717` notebook. The Control Plane / `the-hub--spoke`
-  notebook lives on a SEPARATE container and is unreachable from this
-  token.** See [`docs/agents/siyuan.md`](docs/agents/siyuan.md).
+  in the SiYuan.app desktop workspace (the only SiYuan runtime since
+  2026-12-07; the containers are stopped). Direct HTTP via `$SIYUAN_API_TOKEN`
+  (inherited from HOME Infisical via direnv `source_up`). **The token is admin
+  over all five notebooks of the workspace (home, samples-20260717, pgaak,
+  chinook-laravel, control-plane) — touch ONLY the `samples-20260717`
+  notebook. The token alone does not authorize another one. The `control-plane`
+  notebook has one writer, the Hub & Spoke Control Plane; do not touch it.**
+  See [`docs/agents/siyuan.md`](docs/agents/siyuan.md).
 
 ## Identity switch
 
